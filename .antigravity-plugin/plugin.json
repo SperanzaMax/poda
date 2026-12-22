@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "poda",
+  "version": "0.5.1",
+  "description": "Poda agrega al resumen de la IA lo que suele perder: tus pedidos textuales, los datos más usados y un buscador de toda la charla. Sin IA, sin red.",
+  "author": {
+    "name": "Maximiliano Speranza"
+  },
+  "license": "MIT",
+  "keywords": [
+    "tokens",
+    "context",
+    "compaction",
+    "memory"
+  ],
+  "displayName": "Poda"
+}

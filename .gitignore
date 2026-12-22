@@ -1,0 +1,4 @@
+# los escribe Claude Code en cada computadora
+.claude-plugin/types/
+tsconfig.json
+__pycache__/

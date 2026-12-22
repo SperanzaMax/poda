@@ -1,0 +1,20 @@
+{
+  "name": "poda",
+  "interface": {
+    "displayName": "Poda"
+  },
+  "plugins": [
+    {
+      "name": "poda",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

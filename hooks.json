@@ -1,0 +1,11 @@
+{
+  "poda": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./cli.mjs antigravity",
+        "timeout": 20
+      }
+    ]
+  }
+}

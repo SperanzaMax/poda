@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "^compact$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/cli.mjs\" codex",
+            "timeout": 20,
+            "additionalContextLimit": 9000
+          }
+        ]
+      }
+    ]
+  }
+}

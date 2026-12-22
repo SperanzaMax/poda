@@ -1,0 +1,13 @@
+{
+  "name": "poda",
+  "owner": {
+    "name": "Maximiliano Speranza"
+  },
+  "plugins": [
+    {
+      "name": "poda",
+      "source": "./",
+      "description": "Corta la charla vieja sin gastar tokens y deja un buscador para recuperar cualquier dato."
+    }
+  ]
+}
