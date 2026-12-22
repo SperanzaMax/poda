@@ -93,6 +93,8 @@ Y achicarlo ahorra por sí solo: pasar de 57 a 29 mil, sumado a Poda, da 39 %.
 
 Poda no usa internet, no llama a ninguna IA y no copia tu charla. Lee el archivo que tu programa ya guarda en tu disco. No tiene dependencias.
 
+Al instalarla, Claude Code avisa que «un gancho puede aprobar o reescribir cada llamada», porque no pudo analizar el código. Poda no lo hace: la única herramienta que atiende es la suya, `recordar`. Se puede comprobar en [`hooks/register.ts`](hooks/register.ts).
+
 ## Opciones en Claude Code
 
 - `/poda` muestra las cuentas · `/poda ya` corta ahora · `/poda no` la apaga en esta charla · `/poda si` la prende.
@@ -147,6 +149,7 @@ agy plugin install https://github.com/SperanzaMax/poda             # Antigravity
 - It does nothing in short conversations (under 60k tokens).
 - In Codex and Antigravity a plugin cannot replace the summary, so Poda adds what the summary loses. There it improves recall; savings come from compacting earlier.
 - No network, no AI calls, no copies of your conversation, no dependencies.
+- On install, Claude Code warns that a hook “may approve or rewrite every tool call” because it could not analyze the code. Poda does not: the only tool it answers is its own, `recordar` (see [`hooks/register.ts`](hooks/register.ts)).
 - `/poda` shows the numbers for the current conversation and what weighs most in your startup context; `/poda off` turns it off.
 
 MIT license.
