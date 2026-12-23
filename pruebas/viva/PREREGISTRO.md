@@ -131,3 +131,14 @@ Semillas 801-803, con la ventana que elige Poda: **72 de 72 datos**, 12/12 tramp
 - Sumando todas las tandas con los dos brazos (201-210, 301-306 y 401-410), la poda costó 96 % de lo que costó fábrica; la última completa, sin ningún caso de éstos, 91 %.
 
 > **Sobre las horas:** al escribir anoté horas estimadas. Las corregí el mismo día con el registro de la máquina. El orden no cambió: cada regla quedó escrita antes de correr su tanda.
+
+## Versión 0.7.0 — regla fijada ANTES de correr (23-dic, 14:00)
+- **Cambios:** conectores sin uso plegados, índice de memoria como lista de temas y listas largas en la parte fija. (La regla se escribió con el nombre 0.6.0 e incluía renovar la caché con la charla quieta; eso se sacó después, ver abajo.)
+- **Regresión:** `viva.py`, brazo de la poda, semillas 901-903, dos tipos, con la ventana que elige Poda sola. Se acepta con 95 % o más de los datos. Estas escenas no cargan conectores: miden la memoria tras el corte, no el pliegue.
+
+### Resultado (23-dic): SE ACEPTA
+- **Memoria (Haiku, 6 charlas):** 72 de 72 datos, 12 de 12 preguntas trampa sin inventar, 6 de 6 decisiones, 24 de 24 veces cumplió la regla pedida. No se corrió el brazo de fábrica: es una comprobación de que no empeoró, no una comparación nueva.
+- **Elegir la skill o el conector correcto (Haiku, 36 pedidos por versión):** 28 con la 0.7 y 29 con la 0.5.1. Con este tamaño, no se distinguen.
+- **Tras un corte (una instalación real, 2 corridas por versión):** se escriben 8.390 tokens en lugar de 18.870.
+- **Se sacó:** renovar la caché con la charla quieta. Sumaba de 1,6 a 1,9 puntos en la simulación, pero obligaba a llamar a la IA sin que la persona estuviera.
+- **Cambio posterior a estas pruebas:** en la parte fija quedaron sólo los nombres de las herramientas, sin sus descripciones, que pueden ser de un tercero. Se cubrió con pruebas automáticas y una charla real corta; la regresión no se repitió.

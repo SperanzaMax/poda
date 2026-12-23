@@ -1,6 +1,6 @@
 {
   "name": "poda",
-  "version": "0.5.1",
+  "version": "0.7.0",
   "description": "Corta la charla vieja sin gastar tokens y deja un buscador para recuperar cualquier dato. Prunes long Claude Code conversations for free and keeps everything searchable.",
   "author": {
     "name": "Maximiliano Speranza"

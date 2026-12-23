@@ -1,6 +1,6 @@
 {
   "name": "poda",
-  "version": "0.5.1",
+  "version": "0.7.0",
   "description": "Poda agrega al resumen de la IA lo que suele perder: tus pedidos textuales, los datos más usados y un buscador de toda la charla. Sin IA, sin red.",
   "author": {
     "name": "Maximiliano Speranza"
